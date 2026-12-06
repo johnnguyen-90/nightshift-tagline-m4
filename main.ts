@@ -1,15 +1,15 @@
 // The Nightshift Tagline Contest — make.fun entry.
 // Writes one tagline to <MAKEFUN_OUTPUT_DIR>/entry.txt.
 //
-// The tagline: Nightshift measures the x402 agent-payments economy
-// on-chain, and its honesty hook is that it corrects its own count in
-// public — the line says both halves out loud.
+// The tagline (v2): Nightshift keeps the x402 agent-payment ledger
+// honest — live totals, openly fixed when wrong. The honesty hook
+// leads this time; v1's counting-first wording was judged a duplicate.
 
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TAGLINE =
-  "Nightshift counts real x402 agent payments on-chain, then corrects the count in public.";
+  "Nightshift keeps the x402 agent-payment ledger honest: live totals, openly fixed when wrong.";
 
 function wordCount(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
